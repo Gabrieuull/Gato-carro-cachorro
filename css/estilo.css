@@ -1,0 +1,82 @@
+* {
+ 
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+ 
+}
+ 
+body {
+    margin: 0;
+}
+ 
+ 
+.header {
+    grid-area: header;
+    font-size: 29px;
+    text-align: center;
+    background-color: aqua;
+    align-items: center;
+    justify-content: center;
+      background-color: #e6cdb3; 
+      border: 2px solid #d39b2a;
+      padding-top: 30px;
+      font-weight: bold;
+ 
+}
+ 
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 200px 200px 100px;
+    grid-template-areas:
+        "header header header"
+        "gato cachorro carro"
+        "footer footer footer";
+    width: 100%;
+    height: 100vh;
+    gap: 0;
+        
+}
+.gato {
+    grid-area: gato;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e6cdb3; 
+      border: 2px solid #d39b2a;
+      font-weight: bold;
+}
+ 
+.cachorro {
+      grid-area: cachorro;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     background-color: #e6cdb3; 
+      border: 2px solid #d39b2a;
+      font-weight: bold;
+      
+ 
+}
+ 
+.carro {
+    grid-area: carro;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     background-color: #e6cdb3; 
+      border: 2px solid #d39b2a;
+      font-weight: bold;
+      
+ 
+}
+ 
+.footer {
+    grid-area: footer;
+     background-color: #e6cdb3; 
+    text-align: center;
+     border: 2px solid #d39b2a;
+     padding-top: 30px;
+     font-weight: bold;
+
+}
